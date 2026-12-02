@@ -31,4 +31,4 @@ for ((task_attempt=0; task_attempt<50; task_attempt++)); do
   sleep 0.1
 done
 [[ $task_ready == 1 ]] || { echo 'Isolated provider unavailable; no acceptance claimed.' >&2; exit 2; }
-cargo +1.97 test --locked --features os-keyring --test keyring -- --include-ignored
+cargo +1.97.1 test --locked --features os-keyring --test keyring -- --include-ignored
